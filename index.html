@@ -55,7 +55,7 @@
         }
 
         header {
-            background: linear-gradient(rgba(38, 50, 56, 0.9), rgba(38, 50, 56, 0.95)), 
+            background: linear-gradient(rgba(38, 50, 56, 0.9), rgba(38, 50, 56, 0.95)),
                         url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
             background-size: cover;
             background-position: center;
@@ -482,6 +482,99 @@
             margin-bottom: 15px;
         }
 
+        /* Workshop program */
+        .program-day {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            margin-bottom: 25px;
+        }
+
+        .program-session {
+            display: flex;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            background: var(--white);
+        }
+
+        .session-time {
+            flex-shrink: 0;
+            width: 170px;
+            background: var(--dark);
+            color: var(--white);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 25px 15px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+            text-align: center;
+        }
+
+        .session-time i {
+            font-size: 1.4rem;
+            opacity: 0.8;
+        }
+
+        .session-body {
+            flex: 1;
+            padding: 25px 30px;
+        }
+
+        .session-body > h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .paper {
+            padding: 18px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .paper:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .paper-title {
+            display: flex;
+            gap: 12px;
+            align-items: baseline;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+        }
+
+        .paper-title i {
+            color: var(--secondary);
+        }
+
+        .paper-title span {
+            color: var(--dark);
+        }
+
+        .paper-authors {
+            color: var(--gray);
+            font-size: 0.95rem;
+            margin: 0 0 0 28px;
+        }
+
+        .paper-authors em {
+            font-style: italic;
+            color: #888;
+        }
+
         footer {
             background: var(--dark);
             color: var(--white);
@@ -615,16 +708,16 @@
             header h1 {
                 font-size: 2.3rem;
             }
-            
+
             .date-location {
                 flex-direction: column;
                 align-items: center;
             }
-            
+
             .nav-container {
                 flex-direction: column;
             }
-            
+
             nav {
                 top: 60px;
             }
@@ -634,27 +727,41 @@
             header {
                 padding: 60px 20px 40px;
             }
-            
+
             header h1 {
                 font-size: 2rem;
             }
-            
+
             .header-buttons {
                 flex-direction: column;
                 align-items: center;
             }
-            
+
             .section {
                 padding: 30px 20px;
             }
-            
+
             .keynote-card {
                 flex-direction: column;
             }
-            
+
             .keynote-img {
                 width: 100%;
                 height: 200px;
+            }
+
+            .program-session {
+                flex-direction: column;
+            }
+
+            .session-time {
+                width: 100%;
+                flex-direction: row;
+                padding: 15px;
+            }
+
+            .session-body {
+                padding: 20px;
             }
         }
     </style>
@@ -671,27 +778,27 @@
             <p><span style="color:white;">In conjunction with the</span>  <a href="https://middleware-conf.github.io/2026/" style="color:#FFD700; font-weight:600;" target="_blank">27th ACM International Middleware Conference </a></p>
 
 
-                          
+
 <p><span style="color:white;">14th – 18th December 2026 </span></p>
 <p><span style="color:white;">Universitat Rovira i Virgili
 
 
-    
+
 
 Tarragona, Spain </span></p>
 
-   
 
-            
+
+
             </div>
-            
-           
+
+
         </div>
     </header>
-    
+
     <nav>
-        
-            
+
+
             <div>
                 <a href="#about">About</a>
                 <a href="#topics">Call for Papers</a>
@@ -703,7 +810,7 @@ Tarragona, Spain </span></p>
             </div>
         </div>
     </nav>
-    
+
     <div class="container">
         <section id="about" class="section">
             <h2>About the Workshop</h2>
@@ -711,12 +818,12 @@ Tarragona, Spain </span></p>
                 Welcome to the 2<sup>nd</sup> International workshop on Next-Gen Middleware for MLOps in Distributed Systems (MIND). <strong>MIND</strong> will be hosted in conjunction with the <a href="https://middleware-conf.github.io/2026/" target="_blank" style="color: var(--secondary); font-weight: 600;">27th ACM International Middleware Conference
 
 </a>
-                conference, which will be held in Universitat Rovira i Virgili
+                conference, which will be held in Universitat Rovira i Virgili
 
-Tarragona, Spain from 14th – 18th December 2026. 
+Tarragona, Spain from 14th – 18th December 2026.
             </p>
             <p>
-                This workshop aims to bring together researchers, practitioners, and industry stakeholders to explore middleware innovations that support MLOps in distributed systems. It will focus on practical solutions to real-world challenges in orchestrating end to end ML pipelines, from data collection to model deployment and continuous monitoring in dynamic, heterogeneous, and resource constrained environments.            
+                This workshop aims to bring together researchers, practitioners, and industry stakeholders to explore middleware innovations that support MLOps in distributed systems. It will focus on practical solutions to real-world challenges in orchestrating end to end ML pipelines, from data collection to model deployment and continuous monitoring in dynamic, heterogeneous, and resource constrained environments.
 
             </p>
             <h2>History</h2>
@@ -739,13 +846,13 @@ Tarragona, Spain from 14th – 18th December 2026.
         </a>
     </p>
         </section>
-        
+
         <section id="topics" class="section">
             <h2>Call for Papers</h2>
             <p>
-               Machine Learning Operations (MLOps) is a set of practices that combines machine learning, DevOps, and data engineering to streamline the end to end lifecycle of ML systems. It covers the full spectrum of activities involved in operationalizing ML, such as data collection, preprocessing, model training, validation, deployment, monitoring, and continuous improvement, ensuring scalability, reliability, and efficiency in production environments.  
+               Machine Learning Operations (MLOps) is a set of practices that combines machine learning, DevOps, and data engineering to streamline the end to end lifecycle of ML systems. It covers the full spectrum of activities involved in operationalizing ML, such as data collection, preprocessing, model training, validation, deployment, monitoring, and continuous improvement, ensuring scalability, reliability, and efficiency in production environments.
             </p>
-            
+
             <p>
 
 However, challenges such as large-scale data transfer to cloud, limited bandwidth, latency, and privacy concerns have increased the need for effective MLOps in distributed systems. In these settings, ML workflows must be managed and automated across a combination of cloud, fog, and edge environments. Implementing MLOps in such hybrid infrastructures requires addressing the inherent complexity of distributed pipelines while maintaining system performance, model reliability, and data security.
@@ -755,7 +862,7 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
 
   We invite submissions on a wide range of topics including, but not limited to:
 
-          
+
             <h3 style="color: var(--accent); margin-top: 30px; margin-bottom: 20px;">Topics of Interest</h3>
             <ul>
                 <li>Middleware-supported communication protocols for scalable and efficient MLOps across distributed systems</li>
@@ -769,54 +876,54 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
   <li>Middleware support for federated learning and decentralized model training workflows</li>
             </ul>
         </section>
-        
+
         <section id="important-dates" class="section">
             <h2>Important Dates</h2>
-            
-           
+
+
             <ul>
                <li>
-  Paper Submission Deadline: <strong> October 01, 2026 (extended) </strong>  
+  Paper Submission Deadline: <strong> October 01, 2026 (extended) </strong>
 
 </li>
 
                 <li>Notification of Acceptance: <strong> October 12, 2026</strong></li>
                 <li>Workshop Papers Camera-Ready: <strong> October 16, 2026</strong></li>
-                
+
             </ul>
             <p>*All deadlines are <a href="https://www.timeanddate.com/time/zones/aoe" target="_blank" style="color: var(--secondary); font-weight: 600;"><strong>Anywhere on Earth (AoE)</strong></a>.</p>
         </section>
-        
+
         <section id="submission" class="section">
             <h2>Submission Guidelines</h2>
             <p>Authors are invited to submit original and unpublished work, which must not be submitted concurrently for publication elsewhere, in the following format:</p>
-            
+
             <ul>
                 <li><strong>Full paper (6 pages):</strong> Interesting, novel results or completed work on topics within the scope of the workshop.</li>
                 <li><strong>Short paper (4 pages):</strong> Exciting preliminary work or novel ideas in their early stages.</li>
                 <li><strong>Poster (2 pages):</strong> Working, presentable systems or brief explanations of a research project.</li>
             </ul>
-            
-            
+
+
                 <p>
-                The page length includes figures, tables, appendices, and references. The font size has to be set to 9pt. Papers exceeding this 
-                page limit or with smaller fonts will be desk-rejected without review. Submitted papers must adhere to the formatting instructions of the ACM SIGCONF style, which can be found on the <a href="https://www.acm.org/publications/proceedings-template" target="_blank" style="color: var(--secondary); font-weight: 600;">ACM template page.</a> 
+                The page length includes figures, tables, appendices, and references. The font size has to be set to 9pt. Papers exceeding this
+                page limit or with smaller fonts will be desk-rejected without review. Submitted papers must adhere to the formatting instructions of the ACM SIGCONF style, which can be found on the <a href="https://www.acm.org/publications/proceedings-template" target="_blank" style="color: var(--secondary); font-weight: 600;">ACM template page.</a>
             </p>
-            
+
             <p>
                 For each accepted paper, at least one author is required to register and attend the workshop in-person to present their poster/paper on-site. The Middleware 2026 conference proceedings will be published in the ACM Digital Library.
             </p>
-            
-        
-            
+
+
+
             <p>
-                <strong>Submission Portal:</strong> Submit papers via 
+                <strong>Submission Portal:</strong> Submit papers via
                 <a href="https://mind2026.hotcrp.com/" target="_blank" style="color: var(--secondary); font-weight: 600;">HotCRP</a>.
             </p>
-            
-            
+
+
         </section>
-        
+
         <section id="committee" class="section">
             <h2>Organizing Committee</h2>
 <h3 style="color: var(--accent); margin-bottom: 50px;">General Chairs</h3>
@@ -829,7 +936,7 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
         <div class="profile-content">
  <h3><a href="https://www.ncl.ac.uk/computing/staff/profile/rehmatullah.html" target="_blank"> Dr. Rehmat Ullah </a> </h3>            <p>Senior Lecturer (Associate Professor) at Newcastle University, UK</p>
             <a href="https://www.ncl.ac.uk/computing/staff/profile/rehmatullah.html" target="_blank" class="profile-link">
-                
+
             </a>
         </div>
     </div>
@@ -842,7 +949,7 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
             <h3><a href="https://www.ncl.ac.uk/computing/staff/profile/devjha.html" target="_blank"> Dr. Devki Nandan Jha </a> </h3>
            <p> Lecturer (Assistant Professor) at Newcastle University, UK</p>
             <a href="https://danhlephuoc.info/" target="_blank" class="profile-link">
-               
+
             </a>
         </div>
     </div>
@@ -857,13 +964,13 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
 </h3>
           <p>Senior Lecturer (Associate Professor) at Newcastle University, UK</p>
             <a href="https://www.mmu.ac.uk/staff/profile/dr-muhammad-atif-ur-rehman" target="_blank" class="profile-link">
-                
+
             </a>
         </div>
     </div>
 </div>
 
-            
+
      <section>
   <h3 style="color: var(--accent); margin: 40px 0 20px;">Program Committee Members</h3>
   <ul>
@@ -875,7 +982,7 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
     <li><strong>Ali Raza</strong>: Honda Research Institute Europe, Germany</li>
     <li><strong>Neetesh Kumar</strong>: IIT Roorkee, India</li>
         <li><strong>Francesco Piccialli</strong>: University of Naples Federico II, Italy</li>
-      
+
   </ul>
 </section>
  <section>
@@ -883,38 +990,63 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
   <ul>
     <li><strong>Saif Ul Islam</strong>: University of Warwick, UK</li>
         <li><strong>Ihsan Ullah</strong>: Hongik University, South Korea</li>
-          
+
   </ul>
 </section>
 
 
 
         </section>
-        
+
         <section id="keynote-speakers" class="section">
             <h2>Workshop Program</h2>
-            
-            <div class="keynote-container">
-                <div class="keynote-card">
-                   
-                    <div class="keynote-content">
-            
-            <p>Programme to follow later.</p>
-            
-            
-               
-               
-                      
+
+            <div class="program-day">
+                <i class="far fa-calendar-alt"></i> Tuesday, 15 December 2026
+            </div>
+
+            <div class="program-session">
+                <div class="session-time">
+                    <i class="far fa-clock"></i>
+                    <span>10:30 – 12:00</span>
+                </div>
+                <div class="session-body">
+                    <h3>MIND Session 1</h3>
+
+                    <div class="paper">
+                        <div class="paper-title">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Managing Secrets Across Trust Boundaries in a Federated Workflow Execution Framework</span>
+                        </div>
+                        <p class="paper-authors">
+                            Jeevan Varghese, Natallia Kokash, Ana Oprescu, Adam Belloum
+                            <em>(University of Amsterdam)</em>
+                        </p>
+                    </div>
+
+                    <div class="paper">
+                        <div class="paper-title">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Speculative Expert Prefetching for Resource-Constrained MoE Inference</span>
+                        </div>
+                        <p class="paper-authors">
+                            Liangkun Chen <em>(Sun Yat-sen University)</em>,
+                            Zijian Wen <em>(Sun Yat-sen University)</em>,
+                            Tian Wu <em>(Sun Yat-sen University)</em>,
+                            Chuan Wu <em>(The University of Hong Kong)</em>,
+                            Ennan Zhai <em>(Alibaba Cloud)</em>,
+                            Xu Chen <em>(Sun Yat-sen University)</em>,
+                            Xiaoxi Zhang <em>(Sun Yat-sen University)</em>
+                        </p>
                     </div>
                 </div>
-                
-                
+            </div>
         </section>
-        
+
         <section id="contact" class="section">
             <h2>Contact Us</h2>
             <p>For any inquiries regarding the workshop, please contact MIND chairs at:</p>
-            
+
             <div style="background: rgba(106, 17, 203, 0.05); padding: 25px; border-radius: 12px; margin: 20px 0;">
                 <p style="font-size: 1.2rem; margin-bottom: 15px;">
   <i class="fas fa-envelope" style="color: var(--accent); margin-right: 10px;"></i>
@@ -922,37 +1054,37 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
   <a href="mailto:dev.jha@ncl.ac.uk" style="color: var(--secondary); font-weight: 600;">dev.jha@ncl.ac.uk</a>,
   <a href="mailto:tomasz.szydlo@ncl.ac.uk" style="color: var(--secondary); font-weight: 600;">tomasz.szydlo@ncl.ac.uk</a>
 </p>
-                
+
                 <p style="font-size: 1.2rem; margin-bottom: 15px;"><i class="fas fa-globe" style="color: var(--accent); margin-right: 10px;"></i>  <a href="https://edgeaihub.co.uk/" target="_blank" style="color: var(--secondary); font-weight: 600;">National Edge AI Hub</a></p>
-                
+
                 <p style="font-size: 1.2rem;"><i class="fas fa-university" style="color: var(--accent); margin-right: 10px;"></i>  <a href="https://www.ncl.ac.uk/computing/" target="_blank" style="color: var(--secondary); font-weight: 600;">School of Computing at Newcastle University, UK</a></p>
             </div>
         </section>
     </div>
-    
+
     <footer>
         <div class="footer-content">
             <div class="footer-section">
                 <h3>About MIND</h3>
                 <p>Middleware is software that lies between the operating system and applications, acting as a hidden layer that enables communication and data management in distributed systems. This workshop serves as a unique forum specifically focused on middleware for enabling MLOps in distributed systems. MIND aims to explore next-generation middleware solutions and architectures that support efficient, secure, and scalable MLOps across hybrid, resource-constrained environments.</p>
-                
-            
-            
-            
-            
+
+
+
+
+
         </div>
-        
-        
+
+
     </footer>
-    
+
     <script>
         // Countdown timer
         const deadline = new Date('November 23, 2025 23:59:59').getTime();
-        
+
         function updateCountdown() {
             const now = new Date().getTime();
             const distance = deadline - now;
-            
+
             if (distance < 0) {
                 document.getElementById('countdown').innerHTML = '<div class="countdown-box"><div class="countdown-value">0</div><div class="countdown-label">Days</div></div>' +
                     '<div class="countdown-box"><div class="countdown-value">0</div><div class="countdown-label">Hours</div></div>' +
@@ -961,13 +1093,13 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
                 document.getElementById('countdown-banner').innerHTML = '<strong>Closed for submission</strong>';
                 return;
             }
-            
+
             const days = Math.floor(distance / (1000 * 60 * 60 * 24));
             const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
             const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
             const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-            
-            document.getElementById('countdown').innerHTML = 
+
+            document.getElementById('countdown').innerHTML =
                 `<div class="countdown-box">
                     <div class="countdown-value">${days}</div>
                     <div class="countdown-label">Days</div>
@@ -984,19 +1116,19 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
                     <div class="countdown-value">${seconds}</div>
                     <div class="countdown-label">Seconds</div>
                 </div>`;
-            
+
             document.getElementById('countdown-banner').innerHTML = `${days} days, ${hours} hours, ${minutes} minutes`;
         }
-        
+
         // Update the countdown every second
         setInterval(updateCountdown, 1000);
         updateCountdown(); // Initial call
-        
+
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                
+
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
                     window.scrollTo({
@@ -1006,7 +1138,7 @@ To meet these demands, middleware has emerged as a critical enabler. Middleware 
                 }
             });
         });
-        
+
         // Header scroll effect
         window.addEventListener('scroll', function() {
             const header = document.querySelector('header');
